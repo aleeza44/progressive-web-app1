@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple PWA Example</title>
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="description" content="A simple Progressive Web App example">
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjU2IDhDMTE5IDggOCAxMTkgOCAyNTZzMTExIDI0OCAyNDggMjQ4czI0OC0xMTEgMjQ4LTI0OFMzOTMgOCAyNTYgOHptMCA0NDJjLTEwNi42IDAtMTk0LTg3LjQtMTk0LTE5NFMxNDkuNCA2MiAyNTYgNjJzMTk0IDg3LjQgMTk0IDE5NC04Ny40IDE5NC0xOTQgMTk0eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yNzEgMjY1LjdsLTg1LjctODUuNyA0Mi4zLTQyLjMgODUuNiA4NS42IDU2LjYtNTYuNiA0Mi4zIDQyLjN6Ii8+PC9zdmc+">
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjU2IDhDMTE5IDggOCAxMTkgOCAyNTZzMTExIDI0OCAyNDggMjQ4czI0OC0xMTEgMjQ4LTI0OFMzOTMgOCAyNTYgOHptMCA0NDJjLTEwNi42IDAtMTk0LTg3LjQtMTk0LTE5NFMxNDkuNCA2MiAyNTYgNjJzMTk0IDg3LjQgMTk0IDE5NC04Ny4zIDE5NC0xOTQgMTk0eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yNzEgMjY1LjdsLTg1LjctODUuNyA0Mi4zLTQyLjMgODUuNiA4NS42IDU2LjYtNTYuNiA0Mi4zIDQyLjN6Ii8+PC9zdmc+">
+    <link rel="manifest" id="manifestPlaceholder">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Simple PWA Example</h1>
+            <p class="subtitle">A Progressive Web App demonstration</p>
+        </header>
+        
+        <div class="content">
+            <div class="status">
+                <h2>App Status</h2>
+                <p id="onlineStatus">Checking connection...</p>
+                <p id="serviceWorkerStatus">Checking Service Worker...</p>
+            </div>
+            
+            <button id="installButton" class="btn primary">
+                <i class="fas fa-download"></i> Install App
+            </button>
+            
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Offline Functionality</h3>
+                    <p>Works even without internet connection</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Fast Loading</h3>
+                    <p>Cached resources for instant loading</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>App-like Experience</h3>
+                    <p>Feels like a native mobile app</p>
+                </div>
+            </div>
+            
+            <div class="buttons">
+                <button id="clearCache" class="btn secondary">
+                    <i class="fas fa-trash"></i> Clear Cache
+                </button>
+                
+                <button id="fakeApi" class="btn primary">
+                    <i class="fas fa-database"></i> Simulate API Call
+                </button>
+                
+                <button id="showNotification" class="btn primary">
+                    <i class="fas fa-bell"></i> Show Notification
+                </button>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Simple PWA Example &copy; 2023 | Works offline after first visit</p>
+        </footer>
+    </div>
+    
+    <div class="notification" id="notification">
+        Notification shown successfully!
+    </div>
+</body>
+</html>
